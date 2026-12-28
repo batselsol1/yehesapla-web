@@ -1,0 +1,3 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="6ac991f3-f676-47a2-8974-8a20e5ce1b97",_sentryDebugIdIdentifier="sentry-dbid-6ac991f3-f676-47a2-8974-8a20e5ce1b97")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "AppName", version: "0.3.0"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return t.AthleteCardScreen}});var t=r(d[0])},779,[997]);
